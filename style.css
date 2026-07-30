@@ -1,0 +1,58 @@
+body {
+  background-color: #ffeef2;
+  color: #4a3e3d;
+  font-family: sans-serif;
+  margin: 20px;
+}
+
+h1 {
+  color: #d63384;
+  text-align: center;
+}
+
+h2 {
+  color: #c71585;
+  border-bottom: 2px dashed #ffb6c1
+}
+
+
+
+a {
+  color: #e83e8c;
+  font-weight:bold;
+}
+
+img {
+width: 250px;
+  border-width: 3px;
+  border-style: solid;
+  border-color: #ffb6c1;
+  border-radius: 15px;
+}
+
+
+
+.special {
+color: #d63384;
+  background-color: #ffffff;
+  border-left: 5px sold #ff69b4;
+  padding: 10px;
+  
+}
+
+.large-img {
+  width: 450px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
